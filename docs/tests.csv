@@ -37,3 +37,6 @@ T-35,,hosted-browser,Live assets and browser console,True,True,PASS,2026-12-05,s
 T-36,AC-03,hosted-browser,Project destination 1 opens over HTTPS,True,True,PASS,2026-12-05,scripts/check_hosted.py,
 T-37,AC-03,hosted-browser,Project destination 2 opens over HTTPS,True,True,PASS,2026-12-05,scripts/check_hosted.py,
 T-38,AC-03,hosted-browser,Project destination 3 opens over HTTPS,True,True,PASS,2026-12-05,scripts/check_hosted.py,
+T-39,AC-01,manual-other-person,Switch all three languages on public site,Languages switch correctly,Owner reports tester switched all languages successfully,PASS,2026-12-05,Owner report in chat on 2026-12-05; tester and device not specified,
+T-40,AC-04,manual-other-person,Use site navigation on public site,Navigation works,Owner reports tester traversed menu successfully,PASS,2026-12-05,Owner report in chat on 2026-12-05; tester and device not specified,
+T-41,AC-03,manual-other-person,Open project links on public site,Projects open,Owner reports tester opened projects successfully,PASS,2026-12-05,Owner report in chat on 2026-12-05; tester and device not specified,

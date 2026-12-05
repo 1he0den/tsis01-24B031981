@@ -21,7 +21,7 @@ Public URL: `https://r-sabyrov.gt.tc/`. The owner reported the upload complete, 
 1. Run `npm ci`, `npm run build`, and `python scripts/check_site.py`; inspect the results and generated `src/`.
 2. Push subsequent commits containing source, static `src/`, docs and deliverables. Never push CV PDF, phone, grades, credentials or the assignment PDFs.
 3. Create an InfinityFree account and free subdomain. Enable HTTPS and upload **contents** of `src/` to `htdocs/`.
-4. Completed in Edge on 2026-12-05: desktop and mobile layout, three languages, anchors, project links, assets, reduced motion and browser console. Another browser engine and a second person's manual test remain to be done. There is no form or login to test.
+4. Completed in Edge on 2026-12-05: desktop and mobile layout, three languages, anchors, project links, assets, reduced motion and browser console. The owner also reported another person's successful language, menu and project checks on 2026-12-05; device and browser were not specified. A second browser engine remains untested. There is no form or login to test.
 5. Site and repository URLs are recorded in `submission.json`, `submission/02_Source.txt`, `submission/04_Demo.txt` and this document. Regenerate the report and presentation after remaining evidence is complete.
 6. Tag the final commit: `git tag v1.0`, push the branch and tag, then record the **full** output of `git rev-parse v1.0` for the course form. Submit the Microsoft Forms response before 2026-12-06 23:59 UTC+5.
 

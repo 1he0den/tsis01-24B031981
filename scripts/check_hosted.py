@@ -87,11 +87,12 @@ tests = ROOT / 'docs/tests.csv'
 with tests.open(encoding='utf-8', newline='') as source:
     existing = list(csv.reader(source))
 header = existing[0]
-local = [row for row in existing[1:] if row[2] != 'hosted-browser']
+local = [row for row in existing[1:] if row[2] == 'local-browser']
+other = [row for row in existing[1:] if row[2] not in ('local-browser', 'hosted-browser')]
 with tests.open('w', encoding='utf-8', newline='') as out:
     writer = csv.writer(out)
     writer.writerow(header)
-    writer.writerows(local + rows)
+    writer.writerows(local + rows + other)
 print(f'{sum(row[6] == "PASS" for row in rows)}/{len(rows)} hosted checks passed')
 if bad_responses or errors:
     print('Bad responses:', bad_responses)

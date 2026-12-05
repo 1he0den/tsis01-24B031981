@@ -58,9 +58,13 @@ try:
         browser.close()
 finally:
     server.shutdown()
+    previous = []
+    if (root/'docs/tests.csv').exists():
+        with (root/'docs/tests.csv').open(newline='',encoding='utf-8') as source:
+            previous = [row for row in list(csv.reader(source))[1:] if row[2] != 'local-browser']
     with (root/'docs/tests.csv').open('w',newline='',encoding='utf-8') as out:
         writer=csv.writer(out)
         writer.writerow('test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix'.split(','))
-        writer.writerows(rows)
+        writer.writerows(rows + previous)
 print(f'{len(rows)} checks passed')
 
