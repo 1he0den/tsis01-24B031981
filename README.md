@@ -10,7 +10,7 @@ Personal, single-page website for the Software Engineering TSIS #01 assignment. 
 ## Links and release status
 
 - Public site: pending InfinityFree deployment.
-- GitHub repository: https://github.com/1he0den/tsis01-24B031981 (the local `main` and `origin/main` references match; public visibility could not be independently checked from this workspace).
+- Public GitHub repository: https://github.com/1he0den/tsis01-24B031981 (public access checked through the unauthenticated GitHub API on 2026-12-05).
 - Vibe-coding platform: OpenAI Codex; this local workspace has no public project URL.
 - Release: `v1.0` is planned; no tag or final commit exists yet.
 
