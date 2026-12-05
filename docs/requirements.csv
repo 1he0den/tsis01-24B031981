@@ -1,0 +1,33 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Show a short introduction and personal identity,high,1
+FR-02,FR,,Show KBTU major and previous school,high,1
+FR-03,FR,,Show at least five accurately named subjects,high,1
+FR-04,FR,,Show activities and future plans,high,1
+FR-05,FR,,Show three projects with working public links,high,1
+FR-06,FR,,Show selected public contact methods and privacy statement,high,1
+FR-07,FR,,Switch all essential content and metadata among Kazakh Russian and English,high,2
+FR-08,FR,,Navigate to every main section using accessible anchors,high,2
+FR-09,FR,,Present current role and relevant past experience,medium,2
+NFR-01,NFR,,Work on 375 px mobile and desktop without horizontal overflow,high,1
+NFR-02,NFR,,Use semantic landmarks and useful image alternatives,high,1
+NFR-03,NFR,,Respect reduced-motion preference,medium,2
+NFR-04,NFR,,Publish no passwords phone numbers grades or private photos,high,1
+NFR-05,NFR,,Public site and external assets use HTTPS,high,2
+NFR-06,NFR,,Build from maintained source with repeatable commands,medium,2
+NFR-07,NFR,,Keep interactive background usable without blocking navigation,medium,2
+US-01,US,FR-07,As a visitor I want to select my language so I can understand the complete site,high,2
+AC-01,AC,US-01,"Given the page, when I select KK RU or EN, then the headings body text page title description and html lang match the selected language",high,2
+US-02,US,FR-02,As a recruiter I want to read education and subjects so I can understand the academic background,high,1
+AC-02,AC,US-02,"Given the page, when I open Education, then KBTU Information Systems school 24 and five subjects are visible",high,1
+US-03,US,FR-05,As a visitor I want project links so I can inspect public work,high,1
+AC-03,AC,US-03,"Given Projects, when I inspect its cards, then three named projects have three HTTPS destinations",high,1
+US-04,US,FR-08,As a mobile visitor I want clear navigation so I can reach sections quickly,high,2
+AC-04,AC,US-04,"Given a 375 px viewport, when I open the menu and select Education, then the Education section is reached without horizontal scrolling",high,2
+US-05,US,FR-06,As a visitor I want a public contact route so I can reach Rustem without a form,medium,1
+AC-05,AC,US-05,"Given Contact, when I inspect links, then email Telegram and GitHub are available and a privacy statement is visible",medium,1
+US-06,US,FR-04,As a visitor I want context outside work so I can understand interests and plans,medium,1
+AC-06,AC,US-06,"Given the page, when I scroll, then gym activity and a future career goal are visible",medium,1
+US-07,US,FR-01,As a visitor I want a readable introduction so I can learn who owns the site,medium,2
+AC-07,AC,US-07,"Given reduced motion, when I load the page, then the introduction is readable without animation",medium,2
+US-08,US,FR-09,As a recruiter I want a concise current role so I can understand present work,medium,2
+AC-08,AC,US-08,"Given Experience, when I open the section, then ONMI KZ and its data role are visible",medium,2

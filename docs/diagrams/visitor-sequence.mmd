@@ -1,0 +1,14 @@
+sequenceDiagram
+  actor Visitor
+  participant Browser
+  participant Portfolio
+  participant Content as content.ts
+  Visitor->>Browser: Open HTTPS portfolio
+  Browser->>Portfolio: Load static page
+  Portfolio->>Content: Read default Russian copy
+  Portfolio-->>Browser: Render sections
+  Visitor->>Portfolio: Select Kazakh / Russian / English
+  Portfolio->>Content: Read selected language
+  Portfolio-->>Browser: Update content, title, description, html lang
+  Visitor->>Browser: Select dock anchor
+  Browser-->>Visitor: Scroll to section

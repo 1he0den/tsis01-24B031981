@@ -1,0 +1,14 @@
+# Supervision checkpoints
+
+Only teacher-supervised events belong here. Local work and AI feedback do not count as teacher approval. No checkpoint date, teacher comment or approval has been supplied, so all five remain unverified.
+
+| Checkpoint | Required evidence | Status | Date / teacher feedback / change made |
+| --- | --- | --- | --- |
+| 01 Requirements | Scope, public/private inventory, stories, criteria, backlog | Prepared in docs; teacher review pending | — |
+| 02 Design | Sitemap, two wireframes, two Mermaid diagrams, architecture, languages | Prepared in docs; teacher review pending | — |
+| 03 Prototype | Local or deployed prototype, repository structure, risks | Local prototype exists; teacher review pending | — |
+| 04 Quality | Traceability, tests, defects, agentic review and corrections | Local tests recorded; other-person test and teacher review pending | — |
+| 05 Launch | Public URL, final evidence, reflection, demonstration | Pending deployment and teacher review | — |
+
+After each actual teacher checkpoint, add the date, exact feedback, change made and evidence link. Do not backfill approvals.
+
