@@ -1,0 +1,17 @@
+{
+  "student_id": "24B031981",
+  "full_name": "Rustem Sabyrov",
+  "group": "Thu, 14 - 17",
+  "site_url": "",
+  "repo_url": "",
+  "release_tag": "v1.0",
+  "vibe_platform": "OpenAI Codex",
+  "vibe_project_url": "",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": ["Public deployment and hosted checks are pending", "Manual user testing with another person is pending"]
+}

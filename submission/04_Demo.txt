@@ -1,0 +1,4 @@
+URL: PENDING — InfinityFree HTTPS deployment
+Commit: PENDING — full 40-character SHA of v1.0
+Test credentials: not required; no authentication
+Known limitations: Public hosted checks and another-person manual test are pending.

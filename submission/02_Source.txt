@@ -1,0 +1,4 @@
+Repository: PENDING — public GitHub repository not created yet
+Vibe platform: OpenAI Codex
+Vibe platform project: not applicable — local workspace, no public project URL
+Source directory: repository root; deployable static files in src/
