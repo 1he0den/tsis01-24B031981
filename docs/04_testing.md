@@ -33,6 +33,6 @@ Pending: have at least one other person use the site on desktop and mobile, swit
 - **Input validation:** No form or visitor input exists, so no input validation path is required.
 - **Secrets and authentication:** No login, keys or credentials exist in the site. Hosting credentials must remain outside the repository.
 - **Failure handling:** If WebGL is unavailable, content and navigation still render without the decorative canvas. Reduced-motion preference shows readable text.
-- **Backup:** Source and generated release belong in the public Git repository once created. A pushed repository and tagged release are still pending.
+- **Backup:** The local `main` and `origin/main` references match at commit `2d2833484e34012d11641f18b5edfb00d0c22854`. The final tagged release is pending.
 - **Browser compatibility:** Microsoft Edge was exercised locally. Another engine and the actual hosted site still need testing.
 
