@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="647" height="243" viewBox="0 0 647 243" role="img" aria-labelledby="title">
+  <title id="title">inVision U</title>
+  <path fill="#fff" d="M0 0h647v243H0z"/>
+  <rect x="13" y="62" width="112" height="114" rx="31" fill="#3e77e8"/>
+  <path fill="#fff" d="M43 82c11 0 19 5 19 13s-8 13-19 13c-6 0-10-3-10-8V90c0-5 4-8 10-8Zm39 0c4 0 6 3 6 7v11c0 5 3 8 7 8s7-3 7-8V89c0-4 2-7 6-7s6 3 6 7v11c0 13-8 21-19 21s-19-8-19-21V89c0-4 2-7 6-7Zm-42 31c5 11 20 31 20 40 0 8-6 14-14 14s-14-6-14-14c0-11 5-29 8-40Zm58 18c12 0 19 9 19 20 0 10-5 16-12 16-5 0-8-5-8-11 0-4 1-7 3-10-6 1-8 6-8 11 0 6-3 10-8 10-6 0-10-6-10-15 0-11 9-21 24-21Z"/>
+  <text x="153" y="155" fill="#111" font-family="Georgia, 'Times New Roman', serif" font-size="99" letter-spacing="-4">inVision U</text>
+</svg>

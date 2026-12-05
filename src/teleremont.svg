@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="434" height="100" viewBox="0 0 434 100">
+  <title>Teleremont</title>
+  <path fill="#fff" d="M0 0h434v100H0z"/>
+  <path fill="#161616" d="M0 0h103v100H0z"/>
+  <rect x="20" y="21" width="61" height="61" rx="13" fill="#c4eb25"/>
+  <path fill="#171717" d="M46 34q0-2 3-2h2q2 0 2 3v4h3q2 0 2 3t-2 3h-3v9q0 3 3 3h1q2 0 2 3t-3 3h-2q-9 0-9-9v-9h-2q-2 0-2-3t2-3h3z"/>
+  <path d="M35 70q13-4 27-2M40 72q12-3 26-1" fill="none" stroke="#171717" stroke-width="1.9" stroke-linecap="round"/>
+  <text x="125" y="69" textLength="296" lengthAdjust="spacingAndGlyphs" fill="#111" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="52">Teleremont</text>
+</svg>
