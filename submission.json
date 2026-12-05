@@ -2,7 +2,7 @@
   "student_id": "24B031981",
   "full_name": "Rustem Sabyrov",
   "group": "Thu, 14 - 17",
-  "site_url": "",
+  "site_url": "https://r-sabyrov.gt.tc/",
   "repo_url": "https://github.com/1he0den/tsis01-24B031981",
   "release_tag": "v1.0",
   "vibe_platform": "OpenAI Codex",
@@ -13,5 +13,5 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": ["Public deployment and hosted checks are pending", "Manual user testing with another person is pending"]
+  "known_limitations": ["Decorative cube background requires WebGL; the content remains available without it"]
 }

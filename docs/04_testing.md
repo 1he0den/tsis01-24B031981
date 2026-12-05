@@ -2,20 +2,20 @@
 
 ## Automated checks and traceability
 
-`python scripts/check_site.py` served the generated `src/` locally and ran 19 browser assertions in Microsoft Edge on 2026-12-05. All 19 passed. The script wrote `tests.csv` with actual results and evidence path. Tests cover all eight acceptance criteria, three languages, navigation, section markers, responsive width at 1280 and 375 px, project links, reduced motion, browser console errors and fixed background position. Screenshots are `evidence/desktop.png` and `evidence/mobile.png`. The browser test is a local release test, not a public deployment test.
+`python scripts/check_site.py` served the generated `src/` locally and ran 19 browser assertions in Microsoft Edge on 2026-12-05. All 19 passed. `python scripts/check_hosted.py` then ran 19 checks against `https://r-sabyrov.gt.tc/` on the same date; all 19 passed. The scripts wrote `tests.csv` with actual results and evidence paths. Checks cover all eight acceptance criteria, three languages, navigation, responsive width at 1280 and 375 px, project destinations, reduced motion, browser console errors and the fixed background. Local screenshots are `evidence/desktop.png` and `evidence/mobile.png`; hosted screenshots are `evidence/hosted-desktop.png` and `evidence/hosted-mobile.png`.
 
 | Acceptance criterion | Test IDs | Result |
 | --- | --- | --- |
-| AC-01 | T-03, T-04, T-05 | PASS |
-| AC-02 | T-10 | PASS |
-| AC-03 | T-02 | PASS |
-| AC-04 | T-09 | PASS |
-| AC-05 | T-11 | PASS |
-| AC-06 | T-12 | PASS |
-| AC-07 | T-14 | PASS |
-| AC-08 | T-13 | PASS |
+| AC-01 | T-03–T-05, T-23–T-25 | PASS |
+| AC-02 | T-10, T-26 | PASS |
+| AC-03 | T-02, T-27, T-36–T-38 | PASS |
+| AC-04 | T-09, T-33 | PASS |
+| AC-05 | T-11, T-28 | PASS |
+| AC-06 | T-12, T-29 | PASS |
+| AC-07 | T-14, T-34 | PASS |
+| AC-08 | T-13, T-30 | PASS |
 
-The CSV records each exact test; test ID order follows the current script. Automated checks verify rendered text and destinations, but do not prove that external sites remain reachable or that translations are stylistically correct.
+The CSV records each exact test; test ID order follows the scripts. Automated checks verified that project destinations returned successful HTTPS pages at test time, but do not prove they will always remain reachable or that translations are stylistically correct.
 
 ## Manual user testing
 
@@ -29,10 +29,10 @@ Pending: have at least one other person use the site on desktop and mobile, swit
 
 ## Security and dependability
 
-- **HTTPS:** Public site must be on InfinityFree HTTPS; actual hosted verification is pending. Project URLs are HTTPS. Local loopback HTTP is only for browser tests.
+- **HTTPS:** The InfinityFree site returned HTTP 200 over HTTPS in Edge. All three project destinations also opened over HTTPS. Local loopback HTTP is only for browser tests.
 - **Input validation:** No form or visitor input exists, so no input validation path is required.
 - **Secrets and authentication:** No login, keys or credentials exist in the site. Hosting credentials must remain outside the repository.
 - **Failure handling:** If WebGL is unavailable, content and navigation still render without the decorative canvas. Reduced-motion preference shows readable text.
 - **Backup:** The local `main` and `origin/main` references match at commit `2d2833484e34012d11641f18b5edfb00d0c22854`. The final tagged release is pending.
-- **Browser compatibility:** Microsoft Edge was exercised locally. Another engine and the actual hosted site still need testing.
+- **Browser compatibility:** Microsoft Edge was exercised locally and on the hosted site. Another engine still needs testing.
 

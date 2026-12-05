@@ -1,6 +1,6 @@
-# Reflection — pre-launch draft (approximately 470 words)
+# Reflection — launch draft (400–600 words)
 
-This reflection describes work completed in the local project. It must be updated after the real InfinityFree launch before submission.
+The website was publicly available at `https://r-sabyrov.gt.tc/` on 2026-12-05. The reflection still needs the outcome of another person's manual test and any real teacher feedback before final submission.
 
 ## From first prompt to launch
 
@@ -10,13 +10,13 @@ The first usable site established the content and the three-language structure. 
 
 ## What I verified
 
-The implementation separates translation content from layout. Language buttons update the visible copy, page title, description and the document language. The page uses a static Vite build so the deployed files need no server-side code. A local browser check ran against the built `src/` directory in Microsoft Edge. It passed 19 assertions, including section presence, project links, three language switches, mobile navigation, 375 px width, reduced-motion copy, no browser errors and a fixed background at the top and bottom of the page. Desktop and mobile screenshots were saved. I also checked that the published website copy excludes private details that the assignment warns against. These results are evidence for the local build; they are not proof that the public host works yet.
+The implementation separates translation content from layout. Language buttons update the visible copy, page title, description and the document language. The page uses a static Vite build so the deployed files need no server-side code. A local browser check ran against the built `src/` directory in Microsoft Edge and passed 19 assertions. After uploading the built files to InfinityFree, I opened the public HTTPS URL in Edge and ran 19 more checks. They covered three languages, section navigation, 375 px layout, reduced-motion copy, successful assets, no browser errors and the three external project destinations. All passed. Desktop and mobile screenshots were saved for both local and hosted versions. I also checked that the public website copy excludes private details identified in the assignment.
 
 ## Remaining limitations
 
-The site has not yet been uploaded to InfinityFree, so no public HTTPS URL, hosted screenshot, final tag or commit SHA can honestly be recorded. Testing with another person and teacher supervision checkpoints also remain to be done. The local automated check covers one browser engine; a second browser and human review of all three translations would make the evidence stronger. The animated cube field is decorative but still increases JavaScript and GPU work on devices that support WebGL. External project and contact sites can change independently of this portfolio.
+Testing with another person and teacher supervision checkpoints remain to be done. The current automated checks cover one browser engine; a second browser and human review of all three translations would make the evidence stronger. The final tag and commit SHA are not recorded because the submission evidence is still being completed. The animated cube field is decorative but still increases JavaScript and GPU work on devices that support WebGL. On devices without WebGL, the content remains available with a CSS background. External project and contact sites can change independently of this portfolio.
 
 ## Next improvement
 
-Before release I would have another person use the site on mobile and desktop, record their observations, fix any concrete issue and repeat the local checks. I would then upload the exact built files to a free InfinityFree subdomain, check the live HTTPS URL in all three languages and capture hosted evidence. After that I would update this reflection with the real launch result, finish the AI evidence and presentation, tag the release, and submit the full commit SHA. Longer term, I would add a lightweight background option for low-power devices while preserving the current visual identity.
+Before final submission I would have another person use the public site on mobile and desktop, record their observations, fix any concrete issue and repeat the relevant checks. I would also review the Kazakh, Russian and English copy with a human reader, finish the AI evidence and presentation, tag the release, and submit the full commit SHA. Longer term, I would add a lightweight background option for low-power devices while preserving the current visual identity.
 

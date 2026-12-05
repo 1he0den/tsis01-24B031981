@@ -1,4 +1,4 @@
-URL: PENDING — InfinityFree HTTPS deployment
+URL: https://r-sabyrov.gt.tc/
 Commit: PENDING — full 40-character SHA of v1.0
 Test credentials: not required; no authentication
-Known limitations: Public hosted checks and another-person manual test are pending.
+Known limitations: Decorative cube background requires WebGL; the content remains available without it.

@@ -81,7 +81,7 @@ def pdf(name: str, story):
 
 report = [Paragraph('TSIS #01 — Personal Website', styles['CoverX']),
           Paragraph('Rustem Sabyrov · 24B031981 · Thu, 14 - 17', styles['H2X']),
-          Paragraph('DRAFT: public launch, hosted testing, other-person testing, teacher checkpoints and final SHA are pending.', styles['NoteX'])]
+          Paragraph('DRAFT: public launch and hosted tests are verified; other-person testing, complete AI transcripts, teacher checkpoints and final SHA are pending.', styles['NoteX'])]
 for n in range(1, 9):
     report.append(PageBreak())
     path = next((ROOT / 'docs').glob(f'{n:02}_*.md'))
@@ -136,12 +136,12 @@ def add_slide(title: str, bullets: list[str], label: str = 'DRAFT · 2026-12-05'
     p.font.size = Pt(10)
     p.font.color.rgb = accent
 
-add_slide('Personal portfolio · TSIS #01', ['Rustem Sabyrov · KBTU Information Systems', 'One page · Kazakh, Russian and English', 'Local prototype complete; public launch pending'])
+add_slide('Personal portfolio · TSIS #01', ['Rustem Sabyrov · KBTU Information Systems', 'One page · Kazakh, Russian and English', 'Live on InfinityFree: https://r-sabyrov.gt.tc/'])
 add_slide('Development path', ['Assignment and template reviewed; content selected with privacy boundaries', 'Iteration 1: content, education, projects and responsive layout', 'Iteration 2: translations, visual components, scroll behavior and checks'])
 add_slide('Website features', ['Eight assessed content blocks plus work experience', 'Language buttons update content, title, description and html lang', 'Fixed cube background, translucent cards and anchor navigation', 'Reduced-motion support and mobile dock'])
 add_slide('Architecture and decisions', ['React + TypeScript + Vite build to static src/ for InfinityFree', 'Translation dictionary separated from page layout', 'No backend, forms, authentication, cookies or analytics', 'WebGL background has a fallback and lower idle work'])
 add_slide('Challenges and corrections', ['First scroll reveal did not visibly work on navigation; observer and Web Animations API replaced it', 'Cube field was reduced and GPU work limited', 'Private details and unsupported claims were excluded', 'Unused direct framer-motion dependency was removed'])
-add_slide('Quality evidence', ['19 of 19 local Edge browser assertions passed on the built release', 'All eight acceptance criteria map to local tests', 'Desktop and mobile screenshots saved in docs/evidence/', 'Hosted, second-person and teacher checks remain pending'])
-add_slide('Launch and submission', ['Create public GitHub repo and free InfinityFree HTTPS subdomain', 'Upload exact src/ contents; verify live site in three languages', 'Record full v1.0 SHA and hosted screenshots', 'Replace pending evidence, regenerate PDFs, then submit the form'])
+add_slide('Quality evidence', ['19 of 19 local and 19 of 19 hosted Edge checks passed', 'All eight acceptance criteria map to tests', 'Desktop and mobile screenshots saved for local and hosted releases', 'Second-person and teacher checks remain pending'])
+add_slide('Launch and submission', ['Public GitHub repository and InfinityFree HTTPS site are live', 'Live site verified in three languages at 375 px and desktop width', 'Complete AI transcripts, manual testing and teacher checkpoints', 'Then tag v1.0, record full SHA and submit the form'])
 prs.save(str(OUT / '05_presentation.pptx'))
 print('Created draft PDF report, AI evidence and PowerPoint presentation.')

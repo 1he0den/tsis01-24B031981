@@ -8,7 +8,7 @@ Only teacher-supervised events belong here. Local work and AI feedback do not co
 | 02 Design | Sitemap, two wireframes, two Mermaid diagrams, architecture, languages | Prepared in docs; teacher review pending | — |
 | 03 Prototype | Local or deployed prototype, repository structure, risks | Local prototype exists; teacher review pending | — |
 | 04 Quality | Traceability, tests, defects, agentic review and corrections | Local tests recorded; other-person test and teacher review pending | — |
-| 05 Launch | Public URL, final evidence, reflection, demonstration | Pending deployment and teacher review | — |
+| 05 Launch | Public URL, final evidence, reflection, demonstration | Public URL verified locally; final evidence and teacher review pending | `https://r-sabyrov.gt.tc/`, checked 2026-12-05; no teacher feedback recorded |
 
 After each actual teacher checkpoint, add the date, exact feedback, change made and evidence link. Do not backfill approvals.
 

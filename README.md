@@ -9,7 +9,7 @@ Personal, single-page website for the Software Engineering TSIS #01 assignment. 
 
 ## Links and release status
 
-- Public site: pending InfinityFree deployment.
+- Public site: https://r-sabyrov.gt.tc/ (InfinityFree HTTPS; verified in Edge on 2026-12-05).
 - Public GitHub repository: https://github.com/1he0den/tsis01-24B031981 (public access checked through the unauthenticated GitHub API on 2026-12-05).
 - Vibe-coding platform: OpenAI Codex; this local workspace has no public project URL.
 - Release: `v1.0` is planned; no tag or final commit exists yet.
@@ -27,6 +27,8 @@ npm run build
 ```
 
 `npm run build` writes the deployable static website to `src/`. Upload the **contents** of `src/` to InfinityFree's `htdocs/`. For browser checks, run `python scripts/check_site.py` after building; it serves `src/` locally and needs Playwright plus Microsoft Edge. Local loopback HTTP is used for testing only; the public site must use HTTPS.
+
+Run `python scripts/check_hosted.py` to check the deployed HTTPS site and update the hosted rows in `docs/tests.csv`. The script also saves hosted desktop and mobile screenshots in `docs/evidence/`.
 
 `python scripts/build_submission.py` rebuilds the report PDF, AI evidence PDF and PowerPoint draft from `docs/` and `ai/`. It requires Python packages `reportlab` and `python-pptx`. These files remain drafts until hosted checks and complete AI transcripts are recorded.
 
