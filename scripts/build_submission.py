@@ -70,7 +70,7 @@ def footer(canvas, doc):
     canvas.saveState()
     canvas.setFont(font, 8)
     canvas.setFillColor(colors.HexColor('#667769'))
-    canvas.drawString(18 * mm, 13 * mm, 'TSIS #01 · Rustem Sabyrov · DRAFT until launch evidence is added')
+    canvas.drawString(18 * mm, 13 * mm, 'TSIS #01 · Rustem Sabyrov · DRAFT until final release evidence is added')
     canvas.drawRightString(195 * mm, 13 * mm, str(doc.page))
     canvas.restoreState()
 
@@ -81,7 +81,7 @@ def pdf(name: str, story):
 
 report = [Paragraph('TSIS #01 — Personal Website', styles['CoverX']),
           Paragraph('Rustem Sabyrov · 24B031981 · Thu, 14 - 17', styles['H2X']),
-          Paragraph('DRAFT: public launch and hosted tests are verified; other-person testing, complete AI transcripts, teacher checkpoints and final SHA are pending.', styles['NoteX'])]
+          Paragraph('DRAFT: public launch, hosted tests, another-person testing and six AI transcripts are recorded; teacher checkpoints and final SHA are pending.', styles['NoteX'])]
 for n in range(1, 9):
     report.append(PageBreak())
     path = next((ROOT / 'docs').glob(f'{n:02}_*.md'))
@@ -95,7 +95,7 @@ for filename in ('requirements.csv', 'tests.csv'):
 pdf('01_Report.pdf', report)
 
 ai = [Paragraph('TSIS #01 — AI Evidence', styles['CoverX']),
-      Paragraph('DRAFT: the original complete responses are unavailable for earlier exchanges. These records are not yet sufficient for final submission.', styles['NoteX'])]
+      Paragraph('Six exact prompts and complete user-facing assistant responses recovered from the local Codex session log; each exchange includes evaluation and verification.', styles['NoteX'])]
 for path in sorted((ROOT / 'ai').glob('exchange-*.md')):
     ai.append(PageBreak())
     ai.extend(markdown_flow(path))
@@ -141,7 +141,7 @@ add_slide('Development path', ['Assignment and template reviewed; content select
 add_slide('Website features', ['Eight assessed content blocks plus work experience', 'Language buttons update content, title, description and html lang', 'Fixed cube background, translucent cards and anchor navigation', 'Reduced-motion support and mobile dock'])
 add_slide('Architecture and decisions', ['React + TypeScript + Vite build to static src/ for InfinityFree', 'Translation dictionary separated from page layout', 'No backend, forms, authentication, cookies or analytics', 'WebGL background has a fallback and lower idle work'])
 add_slide('Challenges and corrections', ['First scroll reveal did not visibly work on navigation; observer and Web Animations API replaced it', 'Cube field was reduced and GPU work limited', 'Private details and unsupported claims were excluded', 'Unused direct framer-motion dependency was removed'])
-add_slide('Quality evidence', ['19 of 19 local and 19 of 19 hosted Edge checks passed', 'All eight acceptance criteria map to tests', 'Desktop and mobile screenshots saved for local and hosted releases', 'Second-person and teacher checks remain pending'])
-add_slide('Launch and submission', ['Public GitHub repository and InfinityFree HTTPS site are live', 'Live site verified in three languages at 375 px and desktop width', 'Complete AI transcripts, manual testing and teacher checkpoints', 'Then tag v1.0, record full SHA and submit the form'])
+add_slide('Quality evidence', ['19 of 19 local and 19 of 19 hosted Edge checks passed', 'Another person reported language, menu and project checks successful', 'All eight acceptance criteria map to tests', 'Teacher supervision has not occurred'])
+add_slide('Launch and submission', ['Public GitHub repository and InfinityFree HTTPS site are live', 'Six exact AI exchanges and first usable response are preserved', 'Record any real teacher feedback; do not invent checkpoints', 'Then tag v1.0, record full SHA and submit the form'])
 prs.save(str(OUT / '05_presentation.pptx'))
 print('Created draft PDF report, AI evidence and PowerPoint presentation.')

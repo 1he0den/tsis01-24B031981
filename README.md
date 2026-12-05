@@ -30,7 +30,7 @@ npm run build
 
 Run `python scripts/check_hosted.py` to check the deployed HTTPS site and update the hosted rows in `docs/tests.csv`. The script also saves hosted desktop and mobile screenshots in `docs/evidence/`.
 
-`python scripts/build_submission.py` rebuilds the report PDF, AI evidence PDF and PowerPoint draft from `docs/` and `ai/`. It requires Python packages `reportlab` and `python-pptx`. These files remain drafts until hosted checks and complete AI transcripts are recorded.
+`python scripts/build_submission.py` rebuilds the report PDF, AI evidence PDF and PowerPoint draft from `docs/` and `ai/`. It requires Python packages `reportlab` and `python-pptx`. The first two evidence types are recorded; the report and presentation still need any real teacher feedback and the final release SHA.
 
 ## Repository map
 
