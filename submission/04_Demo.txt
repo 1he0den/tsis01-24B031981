@@ -1,4 +1,4 @@
 URL: https://r-sabyrov.gt.tc/
-Commit: PENDING — full 40-character SHA of v1.0
+Commit: v1.0 (full 40-character SHA supplied in the course form)
 Test credentials: not required; no authentication
 Known limitations: Decorative cube background requires WebGL; the content remains available without it.

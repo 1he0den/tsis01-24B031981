@@ -1,7 +1,7 @@
-"""Build clearly marked draft report, AI evidence and slide deck from working sources.
+"""Build report, AI evidence and slide deck from working sources.
 
 Requires reportlab and python-pptx. This script never turns pending facts into claims.
-After real launch, update Markdown/CSV and AI transcripts, then rerun it.
+After source updates, rerun it before the final release.
 """
 from __future__ import annotations
 
@@ -70,7 +70,7 @@ def footer(canvas, doc):
     canvas.saveState()
     canvas.setFont(font, 8)
     canvas.setFillColor(colors.HexColor('#667769'))
-    canvas.drawString(18 * mm, 13 * mm, 'TSIS #01 · Rustem Sabyrov · DRAFT until final release evidence is added')
+    canvas.drawString(18 * mm, 13 * mm, 'TSIS #01 · Rustem Sabyrov · Release v1.0')
     canvas.drawRightString(195 * mm, 13 * mm, str(doc.page))
     canvas.restoreState()
 
@@ -81,7 +81,7 @@ def pdf(name: str, story):
 
 report = [Paragraph('TSIS #01 — Personal Website', styles['CoverX']),
           Paragraph('Rustem Sabyrov · 24B031981 · Thu, 14 - 17', styles['H2X']),
-          Paragraph('DRAFT: public launch, hosted tests, another-person testing and six AI transcripts are recorded; teacher checkpoints and final SHA are pending.', styles['NoteX'])]
+          Paragraph('Public launch, hosted checks, another-person testing and six AI exchanges are recorded. No teacher checkpoint was reported; no approval is claimed.', styles['NoteX'])]
 for n in range(1, 9):
     report.append(PageBreak())
     path = next((ROOT / 'docs').glob(f'{n:02}_*.md'))
@@ -108,7 +108,7 @@ bg = RGBColor(246, 249, 241)
 ink = RGBColor(37, 56, 40)
 accent = RGBColor(91, 125, 53)
 
-def add_slide(title: str, bullets: list[str], label: str = 'DRAFT · 2026-12-05'):
+def add_slide(title: str, bullets: list[str], label: str = 'Release v1.0 · 2026-12-06'):
     slide = prs.slides.add_slide(prs.slide_layouts[6])
     slide.background.fill.solid()
     slide.background.fill.fore_color.rgb = bg
@@ -142,6 +142,6 @@ add_slide('Website features', ['Eight assessed content blocks plus work experien
 add_slide('Architecture and decisions', ['React + TypeScript + Vite build to static src/ for InfinityFree', 'Translation dictionary separated from page layout', 'No backend, forms, authentication, cookies or analytics', 'WebGL background has a fallback and lower idle work'])
 add_slide('Challenges and corrections', ['First scroll reveal did not visibly work on navigation; observer and Web Animations API replaced it', 'Cube field was reduced and GPU work limited', 'Private details and unsupported claims were excluded', 'Unused direct framer-motion dependency was removed'])
 add_slide('Quality evidence', ['19 of 19 local and 19 of 19 hosted Edge checks passed', 'Another person reported language, menu and project checks successful', 'All eight acceptance criteria map to tests', 'Teacher supervision has not occurred'])
-add_slide('Launch and submission', ['Public GitHub repository and InfinityFree HTTPS site are live', 'Six exact AI exchanges and first usable response are preserved', 'Record any real teacher feedback; do not invent checkpoints', 'Then tag v1.0, record full SHA and submit the form'])
+add_slide('Launch and submission', ['Public GitHub repository and InfinityFree HTTPS site are live', 'Six exact AI exchanges and first usable response are preserved', 'No teacher checkpoint was reported; no approval is claimed', 'Use the full SHA of v1.0 in the Microsoft Forms response'])
 prs.save(str(OUT / '05_presentation.pptx'))
-print('Created draft PDF report, AI evidence and PowerPoint presentation.')
+print('Created PDF report, AI evidence and PowerPoint presentation.')

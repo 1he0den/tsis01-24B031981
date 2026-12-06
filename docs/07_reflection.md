@@ -1,4 +1,4 @@
-# Reflection — launch draft (400–600 words)
+# Reflection (400–600 words)
 
 The website was publicly available at `https://r-sabyrov.gt.tc/` on 2026-12-05. Another person's manual test was reported by the owner on the same date; teacher feedback has not occurred.
 
@@ -14,9 +14,9 @@ The implementation separates translation content from layout. Language buttons u
 
 ## Remaining limitations
 
-The owner reported that another person used language switching, the menu and project links successfully, but did not provide the tester's device or browser. Teacher supervision checkpoints have not occurred. The current automated checks cover one browser engine; a second browser and human review of all three translations would make the evidence stronger. The final tag and commit SHA are not recorded because the submission evidence is still being completed. The animated cube field is decorative but still increases JavaScript and GPU work on devices that support WebGL. On devices without WebGL, the content remains available with a CSS background. External project and contact sites can change independently of this portfolio.
+The owner reported that another person used language switching, the menu and project links successfully, but did not provide the tester's device or browser. No formal teacher checkpoint was reported; I cannot claim an approval that did not happen. The current automated checks cover one browser engine; a second browser and human review of all three translations would make the evidence stronger. The animated cube field is decorative but still increases JavaScript and GPU work on devices that support WebGL. On devices without WebGL, the content remains available with a CSS background. External project and contact sites can change independently of this portfolio.
 
 ## Next improvement
 
-Before final submission I would record any teacher feedback and, if available, the tester's device and browser. I would also review the Kazakh, Russian and English copy with a human reader, update the presentation with any real feedback, tag the release, and submit the full commit SHA. Longer term, I would add a lightweight background option for low-power devices while preserving the current visual identity.
+Before the next iteration I would record any later teacher feedback and, if available, the tester's device and browser. I would also review the Kazakh, Russian and English copy with a human reader. For submission I would use the `v1.0` tag and enter its full commit SHA in the form. Longer term, I would add a lightweight background option for low-power devices while preserving the current visual identity.
 

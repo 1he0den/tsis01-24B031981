@@ -12,9 +12,9 @@ Personal, single-page website for the Software Engineering TSIS #01 assignment. 
 - Public site: https://r-sabyrov.gt.tc/ (InfinityFree HTTPS; verified in Edge on 2026-12-05).
 - Public GitHub repository: https://github.com/1he0den/tsis01-24B031981 (public access checked through the unauthenticated GitHub API on 2026-12-05).
 - Vibe-coding platform: OpenAI Codex; this local workspace has no public project URL.
-- Release: `v1.0` is planned; no tag or final commit exists yet.
+- Release: `v1.0` identifies the submitted commit; use `git rev-parse v1.0` for its full SHA in the form.
 
-Do not insert guessed URLs or a commit SHA into the submission form. See [deployment checklist](docs/06_deployment.md).
+Use the real public URLs above and the full SHA returned by `git rev-parse v1.0` in the submission form. See [deployment checklist](docs/06_deployment.md).
 
 ## Run locally
 
@@ -30,7 +30,7 @@ npm run build
 
 Run `python scripts/check_hosted.py` to check the deployed HTTPS site and update the hosted rows in `docs/tests.csv`. The script also saves hosted desktop and mobile screenshots in `docs/evidence/`.
 
-`python scripts/build_submission.py` rebuilds the report PDF, AI evidence PDF and PowerPoint draft from `docs/` and `ai/`. It requires Python packages `reportlab` and `python-pptx`. The first two evidence types are recorded; the report and presentation still need any real teacher feedback and the final release SHA.
+`python scripts/build_submission.py` rebuilds the report PDF, AI evidence PDF and PowerPoint from `docs/` and `ai/`. It requires Python packages `reportlab` and `python-pptx`. No teacher feedback was reported; the report states this without claiming an approval.
 
 ## Repository map
 
